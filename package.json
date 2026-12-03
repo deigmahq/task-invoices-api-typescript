@@ -1,0 +1,20 @@
+{
+  "name": "invoices-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Invoice listing and month-end statements for the accounts team.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.1",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  }
+}
